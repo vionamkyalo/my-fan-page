@@ -1,0 +1,13 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1400px;
+  margin: 3rem auto 0 auto;
+}
+.card Image{ 
+  width: 100%;
+  height: 2000px;
+  object-fit: cover;
+}
